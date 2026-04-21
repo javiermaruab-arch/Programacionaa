@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Cabecera tabla personalizada */
+.table-dark th {
+    background-color: #343a40 !important;
+    color: white;
+}
+
+/* Card más limpia */
+.card {
+    border-radius: 12px;
+}
+
+/* Botón hover */
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
